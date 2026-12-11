@@ -30,6 +30,7 @@ export interface Project {
   highlights: string[];
   tags: string[];
   caseStudy?: CaseStudy;
+  link?: { label: string; href: string };
 }
 
 export interface Education {

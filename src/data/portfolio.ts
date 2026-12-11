@@ -238,6 +238,22 @@ export const projects: Project[] = [
     tags: ["React", "TanStack", "Tailwind CSS", "i18next", "Firebase"],
   },
   {
+    id: "tabella",
+    title: "Tabella",
+    subtitle: "Open source · Chrome extension",
+    description:
+      "A Chrome extension for testing APIs that have no Swagger page. Paste a curl command or fill in a request, send it with the cookies your browser already has, and read the JSON in a collapsible tree, from the side panel or DevTools.",
+    highlights: [
+      "Curl import and export, with JSON, form-data, urlencoded and raw bodies, and the last 100 requests in history",
+      "Requests use the browser's logged-in session, including HttpOnly cookies, with access granted one site at a time and no server in between",
+      "JSON tree that stays quick on multi-MB responses, keeps large IDs exact, and copies paths like data[0].customer.email",
+      "DevTools tab that lists a page's API calls and opens any of them in the editor to change and send again",
+      "Unit tests with Vitest and end-to-end tests with Playwright against a local test server",
+    ],
+    tags: ["TypeScript", "Preact", "Vite", "Chrome Extension (MV3)", "Vitest", "Playwright"],
+    link: { label: "View on GitHub", href: "https://github.com/kibelenny/tabella" },
+  },
+  {
     id: "edupay",
     title: "EduPay",
     subtitle: "SpaceYaTech Community Project",

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Minus, Plus } from "lucide-react";
+import { ArrowUpRight, Minus, Plus } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 import { projects } from "@/data/portfolio";
 
@@ -53,6 +53,18 @@ const ProjectsSection = () => {
                   <p className="text-lg text-foreground/80 max-w-3xl leading-relaxed">
                     {project.description}
                   </p>
+
+                  {project.link && (
+                    <a
+                      href={project.link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 font-mono text-sm uppercase tracking-wider hover:underline"
+                    >
+                      {project.link.label}
+                      <ArrowUpRight className="w-4 h-4" />
+                    </a>
+                  )}
 
                   <ul className="space-y-3">
                     {project.highlights.map((highlight, hIdx) => (
