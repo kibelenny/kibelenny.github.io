@@ -81,7 +81,8 @@ const Navigation = () => {
               ))}
               <a
                 href="/Lenny-Kibe-Resume.pdf"
-                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className={`px-4 py-2 font-mono text-sm uppercase tracking-wider border-2 transition-all hover-brutal ${
                   isScrolled
                     ? "border-foreground text-foreground"
@@ -128,10 +129,11 @@ const Navigation = () => {
           ))}
           <a
             href="/Lenny-Kibe-Resume.pdf"
-            download
+            target="_blank"
+            rel="noopener noreferrer"
             className="px-8 py-4 font-bold text-primary bg-primary-foreground uppercase tracking-wider border-2 border-primary-foreground"
           >
-            Download Resume
+            View Resume
           </a>
         </div>
       </div>

@@ -89,6 +89,29 @@ const ExperienceSection = () => {
                       </li>
                     ))}
                   </ul>
+
+                  {exp.subRole && (
+                    <div className="mt-8 pt-8 border-t-2 border-border">
+                      <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+                        <h4 className="text-xl font-bold">
+                          {exp.subRole.role}
+                        </h4>
+                        <span className="font-mono text-sm text-muted-foreground">
+                          {exp.subRole.period}
+                        </span>
+                      </div>
+                      <ul className="space-y-4">
+                        {exp.subRole.highlights.map((highlight, idx) => (
+                          <li key={idx} className="flex gap-4 text-foreground/80">
+                            <span className="font-mono text-primary text-sm mt-1">
+                              →
+                            </span>
+                            <span className="leading-relaxed">{highlight}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                 </div>
               ))}
             </div>

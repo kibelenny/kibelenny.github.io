@@ -41,10 +41,11 @@ const ContactSection = () => {
               </a>
               <a
                 href="/Lenny-Kibe-Resume.pdf"
-                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group inline-flex items-center gap-3 px-8 py-4 bg-transparent text-primary-foreground font-bold uppercase tracking-wider text-sm hover-brutal border-2 border-primary-foreground"
               >
-                Download CV
+                View CV
                 <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </a>
             </div>

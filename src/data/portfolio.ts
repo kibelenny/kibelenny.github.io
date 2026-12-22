@@ -30,8 +30,8 @@ export const stats: Stat[] = [
  */
 export const experiences: Experience[] = [
   {
-    id: "presta-fe",
-    period: "01/2024 – Present",
+    id: "presta-fullstack",
+    period: "03/2026 – Present",
     role: "Software Engineer (Full-Stack)",
     company: "Presta Africa",
     summary:
@@ -43,10 +43,28 @@ export const experiences: Experience[] = [
       "Delivered sales-hierarchy KPI, PAR and arrears reporting plus large-volume CSV exports (100k+ rows) for loans, payments, SMS and M-Pesa transactions",
       "Rolled out location-scoped access control across five services and set up canary deployments on Kubernetes (Helm, ingress, ConfigMaps)",
       "Led a React borrower portal (TanStack Router/Query) with a staged loan workflow, document signing, wallet OTP verification and per-country currency and ID rules",
-      "Long-term owner of the admin portal (900+ commits), the Vue 3 IAM console on Keycloak, and Vue/React origination, savings and reconciliation apps for client deployments",
-      "Architected AWS S3, CloudFront and Route 53 hosting with GitHub Actions push-to-deploy pipelines",
-      "Mentored engineering interns into full-time Junior Engineer roles",
     ],
+  },
+  {
+    id: "presta-frontend",
+    period: "01/2024 – 03/2026",
+    role: "Frontend Engineer",
+    company: "Presta Africa",
+    summary:
+      "Owned the platform's web frontends and the AWS hosting and pipelines that ship them, before moving into full-stack work.",
+    highlights: [
+      "Owned the core admin portal (500+ commits in this role) and the Vue 3 IAM console on Keycloak",
+      "Containerized local development with Docker and an Nginx reverse proxy",
+      "Mentored two engineering interns into full-time Junior Engineer roles",
+    ],
+    subRole: {
+      role: "Lead Frontend Engineer",
+      period: "11/2024 – 03/2026",
+      highlights: [
+        "Built Vue and React origination and reconciliation apps for client deployments",
+        "Architected AWS S3, CloudFront and Route 53 hosting with GitHub Actions push-to-deploy pipelines",
+      ],
+    },
   },
   {
     id: "presta-intern",
@@ -313,6 +331,7 @@ export const education: Education[] = [
     degree: "B.Sc. Electronics and Computer Engineering",
     institution:
       "Jomo Kenyatta University of Agriculture and Technology (JKUAT)",
+    note: "Returned to full-time study 07/2023 – 12/2023, between the Presta internship and full-time role.",
   },
   {
     id: "alliance",

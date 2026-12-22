@@ -9,6 +9,11 @@ export interface Experience {
   company: string;
   summary?: string;
   highlights: string[];
+  subRole?: {
+    role: string;
+    period: string;
+    highlights: string[];
+  };
 }
 
 export interface SkillCategory {
@@ -38,6 +43,7 @@ export interface Education {
   period: string;
   degree: string;
   institution: string;
+  note?: string;
 }
 
 export interface Stat {

@@ -49,6 +49,9 @@ const EducationSection = () => {
               <div className="md:col-span-8">
                 <h3 className="text-xl md:text-2xl font-bold">{edu.degree}</h3>
                 <p className="text-muted-foreground mt-2">{edu.institution}</p>
+                {edu.note && (
+                  <p className="text-sm text-muted-foreground mt-2">{edu.note}</p>
+                )}
               </div>
             </div>
             // </AnimatedSection>

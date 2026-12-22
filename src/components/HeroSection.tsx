@@ -81,10 +81,11 @@ const HeroSection = () => {
         <div className="mt-12 flex flex-wrap gap-4 animate-slide-up-delay-3">
           <a
             href="/Lenny-Kibe-Resume.pdf"
-            download
+            target="_blank"
+            rel="noopener noreferrer"
             className="group relative px-8 py-4 bg-primary-foreground text-primary font-bold uppercase tracking-wider text-sm hover-brutal border-2 border-primary-foreground"
           >
-            Download Resume
+            View Resume
           </a>
           <a
             href="https://www.linkedin.com/in/lenny-k-36b8b9141"
