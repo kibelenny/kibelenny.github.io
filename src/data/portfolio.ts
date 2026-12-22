@@ -272,6 +272,22 @@ export const projects: Project[] = [
     link: { label: "View on GitHub", href: "https://github.com/kibelenny/tabella" },
   },
   {
+    id: "graduation-site",
+    title: "Graduation Invite & Live Event Site",
+    subtitle: "Personal project · Live event, December 2026",
+    description:
+      "An invitation site for a family graduation that turned into the event's companion on the day: guests RSVP from a WhatsApp link, follow the live programme, and share photos and messages from their phones. The demo uses made-up names and lets you switch between each stage of the event.",
+    highlights: [
+      "Animated envelope intro with a personal greeting for each guest, countdown, directions and RSVPs saved to a Google Sheet",
+      "Graduation Day mode that switches on by date, with a live programme moved along from a key-protected remote page",
+      "Shared photo wall, photo missions, messages and voice notes recorded in the browser",
+      "After the event, a gallery of the official photos and a story-style recap of the day",
+      "One HTML file with no framework or build step, on Cloudflare Pages with a Google Apps Script backend",
+    ],
+    tags: ["JavaScript", "HTML/CSS", "Google Apps Script", "Google Sheets", "Cloudflare Pages"],
+    link: { label: "Try the demo", href: "https://grad-invite-demo.pages.dev" },
+  },
+  {
     id: "edupay",
     title: "EduPay",
     subtitle: "SpaceYaTech Community Project",
